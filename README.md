@@ -33,9 +33,9 @@ Video praktikum vertikal (rasio **9:16**) dengan penjelasan di setiap langkah da
 
 | Komponen | Keterangan | Tautan / File |
 | :--- | :--- | :--- |
-| **Video Praktikum 1 (Indeks & EXPLAIN)** | Rasio 9:16, penjelasan langkah & hasil | `https://youtu.be/zXRCDOZC7k8?si=KzeRYD5pW-HIRRMB` |
-| **Video Praktikum 2 (Subquery & View)** | Rasio 9:16, XAMPP hingga rekap KRS | `https://youtu.be/zXRCDOZC7k8?si=KzeRYD5pW-HIRRMB` |
-| **Berkas SQL** | Query lengkap (Indeks, Subquery, View, Laporan) | `tugas.sql` |
+| **Video Praktikum 1 (Indeks & EXPLAIN)** | Rasio 9:16, penjelasan langkah & hasil | `(https://youtu.be/zXRCDOZC7k8?si=KzeRYD5pW-HIRRMB)` |
+| **Video Praktikum 2 (Subquery & View)** | Rasio 9:16, XAMPP hingga rekap KRS | `(https://youtu.be/zXRCDOZC7k8?si=KzeRYD5pW-HIRRMB)` |
+| **Berkas SQL** | Query lengkap (Indeks, Subquery, View, Laporan) | `(tugas.sql)` |
 
 ---
 
